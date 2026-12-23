@@ -44,7 +44,7 @@ eBird data, sensitive locations or real observer effort records were
 downloaded**. Effort-aware prediction and effort-aware/adaptive arrival
 estimation improve on opportunistic counts under equal travel effort, but
 detection and occupancy are not identified separately in real data here; real
-arrival estimates remain deferred. See docs/review.md (`docs/review.md`).
+arrival estimates remain out of scope. See docs/review.md (`docs/review.md`).
 
 **Outlook.** The verified pilot and manuscript provide a reproducible baseline for follow-up analyses under the stated gate and release boundary. See [@fig:design], [@fig:results], [@fig:sensitivity] and [@fig:checks].
 

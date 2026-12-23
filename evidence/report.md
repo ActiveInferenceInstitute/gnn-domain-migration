@@ -1,6 +1,6 @@
 # Migration and community science pilot
 
-Local exploratory synthetic checklist/migration pilot for Deferred Study 25. No remote write or public release occurred.
+Local exploratory synthetic checklist/migration pilot for GNN Research Study 25. No remote write or public release occurred.
 
 ## Gate checks
 
@@ -29,4 +29,4 @@ True arrivals: 5, 8, 11, 13, 6, 9, 12, 15.
 
 ## Interpretation boundary
 
-Synthetic complete checklists and a sealed synthetic migration benchmark; no eBird data or sensitive locations were downloaded. Effort-aware logistic prediction lowers held-out log loss and Brier score, and effort-aware/adaptive arrival estimates reduce error over opportunistic counts at equal travel effort. Detection is not separated from occupancy in real data here; real arrival claims remain deferred.
+Synthetic complete checklists and a sealed synthetic migration benchmark; no eBird data or sensitive locations were downloaded. Effort-aware logistic prediction lowers held-out log loss and Brier score, and effort-aware/adaptive arrival estimates reduce error over opportunistic counts at equal travel effort. Detection is not separated from occupancy in real data here; real arrival claims remain out of scope.

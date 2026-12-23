@@ -48,7 +48,7 @@ def sha256_file(path: Path) -> str:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "migration-pilot-protocol/v1",
-        "study": "Deferred Study 25: Migration and community science",
+        "study": "GNN Research Study 25: Migration and community science",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory synthetic checklist/migration pilot only. No remote writes, publication, merge or deposit. No real arrival estimate or sensitive-location release; synthetic benchmark only.",
         "pinned_simulation": {
@@ -155,7 +155,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Migration and community science pilot",
         "",
-        "Local exploratory synthetic checklist/migration pilot for Deferred Study 25. No remote write or public release occurred.",
+        "Local exploratory synthetic checklist/migration pilot for GNN Research Study 25. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",
@@ -189,7 +189,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
             "",
             "## Interpretation boundary",
             "",
-            "Synthetic complete checklists and a sealed synthetic migration benchmark; no eBird data or sensitive locations were downloaded. Effort-aware logistic prediction lowers held-out log loss and Brier score, and effort-aware/adaptive arrival estimates reduce error over opportunistic counts at equal travel effort. Detection is not separated from occupancy in real data here; real arrival claims remain deferred.",
+            "Synthetic complete checklists and a sealed synthetic migration benchmark; no eBird data or sensitive locations were downloaded. Effort-aware logistic prediction lowers held-out log loss and Brier score, and effort-aware/adaptive arrival estimates reduce error over opportunistic counts at equal travel effort. Detection is not separated from occupancy in real data here; real arrival claims remain out of scope.",
             "",
         ]
     )

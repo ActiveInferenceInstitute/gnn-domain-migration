@@ -1,10 +1,11 @@
 {
   "code_files": {
-    "migration_study/__init__.py": "465e227a3998c9bd7bfeff0a95172391018b91c7227a34cfdea3003fab301413",
+    "migration_study/__init__.py": "73d001ab724d89b112b2ad7605e94e147418bf9bb55b284590cbb2bcac513fde",
     "migration_study/core.py": "2ed6a46eec779fefbca8a2c7ace9d26fcab4eb111863aae1e32f5817fce3718a",
-    "migration_study/study.py": "15314557192bfc8e1645461ffe522c7098b8f85203b5e3e326471299607e44dd",
+    "migration_study/study.py": "11fcd03bb0175b0af6d92edd4a1190c8699e8fa33d4c5646b947d8f9f2040e55",
     "run.sh": "766871d71fd5badeb37d6c35c313a37102e44d8826a0c059f56379024c0e930b",
     "tests/test_core.py": "3f85320b2fb1883590c50e796eae1a0e36e252f065a64af9a2f9abd30da7684a",
+    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722",
     "tests/test_study.py": "1a2e90e6e0bca0ad2e8f424976c9222aa762f1fac69f9be2f22a9e1e5ecfdde4"
   },
   "created_by": "migration_study.study",
@@ -18,12 +19,12 @@
       "sha256": "d70fe9dee494693425213d48b065b74192a5cbe01c8eb5aecdf06359b1605c81"
     },
     "protocol.json": {
-      "bytes": 3213,
-      "sha256": "4c6ca2136be53d883300450d6cf6349cb2ed7e6d29a0fe48ec016bcfc9b31675"
+      "bytes": 3217,
+      "sha256": "658bb1eaf7e5c7a0d413d7aa0964a778f0b438a828b5a1663c14f9d545eab61e"
     },
     "report.md": {
-      "bytes": 1895,
-      "sha256": "e1aa7903c0314e982ea797eb5cc9165c55fed296c8474b537438335205de18d5"
+      "bytes": 1903,
+      "sha256": "c8926661d052bce2d2d3925ebf15d500ce517051a82c5cbc5491a822541b08b2"
     },
     "survey-results.json": {
       "bytes": 10286,
