@@ -20,12 +20,12 @@
       "survey-results.json": "a410a10d64e83f58736e45ae609e155ec3d34bcfb4cfcf5c01a3349c1caed00c"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "cb56e6cc792f3f18c0f054fa63c702bd3963d6b1645adfbd4d9bd2c287143662",
+    "manifest_sha256": "d0cfcab3bc54960d02839c5c8a404d2b311d9e066fc028dd6745fb5b10576f56",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 5,
       "log": "verification/replay.log",
-      "log_sha256": "7a19b35960cb1d907eaf24874c4b74174797f8eb55b1183ab2e780154355ed0d",
+      "log_sha256": "36b78ab58855926be12bc09d69c90f1dada9e89d10c39aa09190086505957e93",
       "ok": true,
       "replayed_files": 5
     },
@@ -84,7 +84,7 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "2f86d131692458e336e93e3c737da860e34e89cd8ef069ccc827d8ab354af045",
-    "verification/replay.log": "7a19b35960cb1d907eaf24874c4b74174797f8eb55b1183ab2e780154355ed0d",
+    "verification/replay.log": "36b78ab58855926be12bc09d69c90f1dada9e89d10c39aa09190086505957e93",
     "verification/study.log": "dfdc90283efacf636ec76234577d74b00ba7bee6006407ec359b6724fd602c28",
     "verification/test-index.csv": "e7f391c0ec924bdece59d9e10c3014f13d43a4f55fce97c63ec011df220fd213"
   },
