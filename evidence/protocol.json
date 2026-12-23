@@ -65,5 +65,5 @@
   },
   "release_boundary": "Local exploratory synthetic checklist/migration pilot only. No remote writes, publication, merge or deposit. No real arrival estimate or sensitive-location release; synthetic benchmark only.",
   "schema": "migration-pilot-protocol/v1",
-  "study": "Deferred Study 25: Migration and community science"
+  "study": "GNN Research Study 25: Migration and community science"
 }

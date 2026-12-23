@@ -18,7 +18,7 @@
 - **Findings:** held-out log loss .5133 vs .7060 (Brier .1682 vs .2543);
   arrival MAE 9.25 opportunistic, 3.88 effort-aware threshold (fitted beta .6),
   0.88 adaptive, all at equal 64 travel effort hours.
-- **Deferred:** eBird checklists, sensitive-location handling, observer skill
+- **Out of scope:** eBird checklists, sensitive-location handling, observer skill
   and detectability heterogeneity, distance sampling, multiple seasons and
   confidence intervals for arrival estimates.
 - **Boundary:** synthetic protocol only; no remote/public/archive action; prior

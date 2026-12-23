@@ -1370,7 +1370,7 @@
       },
       "release_boundary": "Local exploratory synthetic checklist/migration pilot only. No remote writes, publication, merge or deposit. No real arrival estimate or sensitive-location release; synthetic benchmark only.",
       "schema": "migration-pilot-protocol/v1",
-      "study": "Deferred Study 25: Migration and community science"
+      "study": "GNN Research Study 25: Migration and community science"
     },
     "survey-results.json": {
       "arrival_study": {
@@ -1909,10 +1909,10 @@
   "evidence_files_sha256": {
     "analysis.json": "03144893f573c8818d74fd20c54929ceefce013bc00cfb7bf9034cddd8f27103",
     "checklist-data.json": "d70fe9dee494693425213d48b065b74192a5cbe01c8eb5aecdf06359b1605c81",
-    "protocol.json": "4c6ca2136be53d883300450d6cf6349cb2ed7e6d29a0fe48ec016bcfc9b31675",
+    "protocol.json": "658bb1eaf7e5c7a0d413d7aa0964a778f0b438a828b5a1663c14f9d545eab61e",
     "survey-results.json": "a410a10d64e83f58736e45ae609e155ec3d34bcfb4cfcf5c01a3349c1caed00c"
   },
-  "evidence_manifest_sha256": "50bbf63f6db88e04eba30f5f939e463f4835ab910e734d2d0a7b9cfd29f605d6",
+  "evidence_manifest_sha256": "cb56e6cc792f3f18c0f054fa63c702bd3963d6b1645adfbd4d9bd2c287143662",
   "study": 25,
   "title": "Migration and community science"
 }
