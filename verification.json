@@ -1,0 +1,92 @@
+{
+  "analysis": {
+    "file": "evidence/analysis.json",
+    "sha256": "03144893f573c8818d74fd20c54929ceefce013bc00cfb7bf9034cddd8f27103"
+  },
+  "code_files_sha256": {
+    "migration_study/__init__.py": "465e227a3998c9bd7bfeff0a95172391018b91c7227a34cfdea3003fab301413",
+    "migration_study/core.py": "2ed6a46eec779fefbca8a2c7ace9d26fcab4eb111863aae1e32f5817fce3718a",
+    "migration_study/study.py": "15314557192bfc8e1645461ffe522c7098b8f85203b5e3e326471299607e44dd",
+    "run.sh": "75bae01b87777021f2df96ca80f91a123fe9b7351c081fedcd866fa5ac5dfb31",
+    "tests/test_core.py": "3f85320b2fb1883590c50e796eae1a0e36e252f065a64af9a2f9abd30da7684a",
+    "tests/test_study.py": "1a2e90e6e0bca0ad2e8f424976c9222aa762f1fac69f9be2f22a9e1e5ecfdde4"
+  },
+  "deferred_rank": 25,
+  "evidence": {
+    "files_sha256": {
+      "analysis.json": "03144893f573c8818d74fd20c54929ceefce013bc00cfb7bf9034cddd8f27103",
+      "checklist-data.json": "d70fe9dee494693425213d48b065b74192a5cbe01c8eb5aecdf06359b1605c81",
+      "protocol.json": "4c6ca2136be53d883300450d6cf6349cb2ed7e6d29a0fe48ec016bcfc9b31675",
+      "report.md": "e1aa7903c0314e982ea797eb5cc9165c55fed296c8474b537438335205de18d5",
+      "survey-results.json": "a410a10d64e83f58736e45ae609e155ec3d34bcfb4cfcf5c01a3349c1caed00c"
+    },
+    "manifest": "evidence/manifest.json",
+    "manifest_sha256": "38cee9acf1a2a1483928175313aaa8812d88ced5385cee6963e75c3b022eb074",
+    "replay": {
+      "command": "PYTHON=python3.13 sh run.sh verify",
+      "evidence_files_checked": 5,
+      "log": "verification/replay.log",
+      "log_sha256": "4384315ffeb3752b488afdc5480397ab5e30b157a88f639245ba5f66e6f55e36",
+      "ok": true,
+      "replayed_files": 5
+    },
+    "study_run_log": "verification/study.log",
+    "study_run_log_sha256": "1864b8b79fac270cd23c2df290acd8c272d002de882db10af3d3dd095c7e7c78"
+  },
+  "gate_checks": {
+    "adaptive_beats_opportunistic_arrival": true,
+    "all_sites_repeated": true,
+    "checklists": 74,
+    "effort_aware_beats_opportunistic": true,
+    "effort_aware_beats_opportunistic_arrival": true,
+    "equal_travel_effort": true,
+    "held_out_includes_new_regions": true,
+    "held_out_includes_new_season": true,
+    "held_out_rows": 45,
+    "migration_arrivals_pinned": true,
+    "no_detections_before_arrival": true,
+    "pilot_gate_satisfied": true,
+    "region_season_split_valid": true,
+    "repeated_visit_sites": 16
+  },
+  "id": "25",
+  "name": "gnn-deferred-25-migration",
+  "protocol": {
+    "file": "evidence/protocol.json",
+    "sha256": "4c6ca2136be53d883300450d6cf6349cb2ed7e6d29a0fe48ec016bcfc9b31675"
+  },
+  "python": "3.13.18",
+  "release": {
+    "merged": false,
+    "public_release": false,
+    "remote_actions": "none",
+    "state": "local exploratory candidate, unreleased",
+    "uploaded": false
+  },
+  "schema": "gnn-deferred-study-verification/v1",
+  "stage": "exploratory-local-pilot",
+  "study_metadata": {
+    "date": "2026-12-22",
+    "release_boundary": "Local exploratory synthetic checklist/migration pilot only. No remote writes, publication, merge or deposit. No real arrival estimate or sensitive-location release; synthetic benchmark only.",
+    "study": "Deferred Study 25: Migration and community science"
+  },
+  "test_runs": {
+    "Python 3.13.18": {
+      "command": "PYTHON=python3.13 sh run.sh check",
+      "log": "verification/check.log",
+      "log_sha256": "2f86d131692458e336e93e3c737da860e34e89cd8ef069ccc827d8ab354af045",
+      "skipped": 0,
+      "status": "pass",
+      "test_index": "verification/test-index.csv",
+      "test_index_sha256": "e7f391c0ec924bdece59d9e10c3014f13d43a4f55fce97c63ec011df220fd213",
+      "tests": 8
+    }
+  },
+  "verification_logs_sha256": {
+    "verification/check.log": "2f86d131692458e336e93e3c737da860e34e89cd8ef069ccc827d8ab354af045",
+    "verification/replay.log": "4384315ffeb3752b488afdc5480397ab5e30b157a88f639245ba5f66e6f55e36",
+    "verification/study.log": "1864b8b79fac270cd23c2df290acd8c272d002de882db10af3d3dd095c7e7c78",
+    "verification/test-index.csv": "e7f391c0ec924bdece59d9e10c3014f13d43a4f55fce97c63ec011df220fd213"
+  },
+  "verified_utc": "2026-12-23T03:20:33+00:00"
+}

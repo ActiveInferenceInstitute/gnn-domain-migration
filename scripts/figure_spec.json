@@ -1,0 +1,82 @@
+{
+  "title": "Migration and community science: did the birds move, or did the observers?",
+  "question": "Did the birds move, or did the observers?",
+  "slug": "migration",
+  "category": "Earth systems",
+  "headlines": [
+    "Gate passes: repeated-visit sites 16/16; region-season split valid with no",
+    "Held-out checklist prediction: opportunistic counts log loss 0.7060 /",
+    "Arrival MAE (days, equal 64 effort hours): opportunistic counts 9.25"
+  ],
+  "design": {
+    "data": "Pinned synthetic complete checklists across 8 regions × 2 sites, 24-day Region-season split: development = regions 0–3 and days 1–12 (29 rows);",
+    "mechanism": "Infer presence, arrival date and detectability from complete checklists, effort and season. Revisit, sample another cell or wait. Prefer calibrated range estimates at fixed travel effort.",
+    "comparison": "Compare an effort-aware occupancy model, opportunistic counts and adaptive sampling. Hold out regions and seasons. Score checklist prediction on observations and arrival error under known simulated migration.",
+    "gate": "Proceed once repeated-visit units and region-season split support an effort-aware baseline with independent arrivals in simulation. Defer real arrival estimates when effort and occupancy cannot be identified separately."
+  },
+  "gate_lines": [
+    "adaptive_beats_opportunistic_arrival: True",
+    "all_sites_repeated: True",
+    "checklists: 74",
+    "effort_aware_beats_opportunistic: True",
+    "effort_aware_beats_opportunistic_arrival: True",
+    "equal_travel_effort: True",
+    "held_out_includes_new_regions: True"
+  ],
+  "footer": "Publish an effort-sensitive atlas using permitted, aggregated observations. Keep detection separate from absence. Test robustness when most observers visit the same accessible sites.",
+  "alt": "Graphical abstract. Did the birds move, or did the observers?. Gate passes: repeated-visit sites 16/16; region-season split valid with no Held-out checklist prediction: opportunistic counts log loss 0.7060 / Arrival MAE (days, equal 64 effort hours): opportunistic counts 9.25. Scope: Publish an effort-sensitive atlas using permitted, aggregated observations. Keep detection separate from absence. Test robustness when most observers visit the same accessible sites.",
+  "primary": {
+    "heading": "Arrival estimation under sealed synthetic migration (equal 64 travel effort hours)",
+    "header": [
+      "Policy",
+      "Visits",
+      "Effort hours",
+      "Arrival MAE (days)",
+      "Estimates"
+    ],
+    "rows": [
+      [
+        "opportunistic_counts",
+        "32",
+        "64",
+        "9.25",
+        "[14, 11, 12, 25, 16, 25, 25, 25]"
+      ],
+      [
+        "effort_aware_occupancy",
+        "32",
+        "64",
+        "3.88",
+        "[5, 11, 7, 11, 12, 19, 7, 16]"
+      ],
+      [
+        "adaptive_sampling",
+        "32",
+        "64",
+        "0.88",
+        "[5, 9, 12, 14, 7, 10, 13, 16]"
+      ]
+    ]
+  },
+  "secondary": {
+    "heading": "Held-out checklist prediction",
+    "header": [
+      "Model",
+      "Held-out log loss",
+      "Held-out Brier"
+    ],
+    "rows": [
+      [
+        "opportunistic_counts",
+        "0.7060",
+        "0.2543"
+      ],
+      [
+        "effort_aware_occupancy",
+        "0.5133",
+        "0.1682"
+      ]
+    ]
+  },
+  "short": "migration"
+}

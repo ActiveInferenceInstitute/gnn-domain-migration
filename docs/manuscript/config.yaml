@@ -1,0 +1,33 @@
+paper:
+  title: "Migration and community science: did the birds move, or did the observers?"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract. Did the birds move, or did the observers?. Gate passes: repeated-visit sites 16/16; region-season split valid with no Held-out checklist prediction: opportunistic counts log loss 0.7060 / Arrival MAE (days, equal 64 effort hours): opportunistic counts 9.25. Scope: Publish an effort-sensitive atlas using permitted, aggregated observations. Keep detection separate from absence. Test robustness when most observers visit the same accessible sites."
+  frontmatter:
+  - 00a_plate.md
+  - 00b_plate.md
+  - 00c_plate.md
+  - 00d_plate.md
+authors:
+- name: Daniel Ari Friedman
+  affiliation: Active Inference Institute
+  email: daniel@activeinference.institute
+  orcid: 0000-0001-6232-9096
+publication:
+  release_status: unreleased
+metadata:
+  language: en
+manuscript_dir: docs/manuscript
+rendering:
+  section_breaks: false
+  figure_height_fraction: 0.59
+  front_matter_figure_height_fraction: 0.64
+  cover_height_fraction: 0.51
+  include_date: false
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false
