@@ -1,0 +1,13 @@
+test_arrival_surveys_equal_effort_and_errors (test_core.MigrationCoreTests.test_arrival_surveys_equal_effort_and_errors) ... ok
+test_checklist_pinned_and_split (test_core.MigrationCoreTests.test_checklist_pinned_and_split) ... ok
+test_detection_probability_bounds (test_core.MigrationCoreTests.test_detection_probability_bounds) ... ok
+test_effort_aware_baseline_beats_opportunistic (test_core.MigrationCoreTests.test_effort_aware_baseline_beats_opportunistic) ... ok
+test_first_detection_and_threshold_model_known_cases (test_core.MigrationCoreTests.test_first_detection_and_threshold_model_known_cases) ... ok
+test_repeated_visit_units (test_core.MigrationCoreTests.test_repeated_visit_units) ... ok
+test_generate_and_verify_evidence (test_study.MigrationStudyTests.test_generate_and_verify_evidence) ... ok
+test_protocol_declares_synthetic_boundary_and_split (test_study.MigrationStudyTests.test_protocol_declares_synthetic_boundary_and_split) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.044s
+
+OK

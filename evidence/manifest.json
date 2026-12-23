@@ -1,0 +1,34 @@
+{
+  "code_files": {
+    "migration_study/__init__.py": "465e227a3998c9bd7bfeff0a95172391018b91c7227a34cfdea3003fab301413",
+    "migration_study/core.py": "2ed6a46eec779fefbca8a2c7ace9d26fcab4eb111863aae1e32f5817fce3718a",
+    "migration_study/study.py": "15314557192bfc8e1645461ffe522c7098b8f85203b5e3e326471299607e44dd",
+    "run.sh": "766871d71fd5badeb37d6c35c313a37102e44d8826a0c059f56379024c0e930b",
+    "tests/test_core.py": "3f85320b2fb1883590c50e796eae1a0e36e252f065a64af9a2f9abd30da7684a",
+    "tests/test_study.py": "1a2e90e6e0bca0ad2e8f424976c9222aa762f1fac69f9be2f22a9e1e5ecfdde4"
+  },
+  "created_by": "migration_study.study",
+  "evidence_files": {
+    "analysis.json": {
+      "bytes": 11764,
+      "sha256": "03144893f573c8818d74fd20c54929ceefce013bc00cfb7bf9034cddd8f27103"
+    },
+    "checklist-data.json": {
+      "bytes": 12335,
+      "sha256": "d70fe9dee494693425213d48b065b74192a5cbe01c8eb5aecdf06359b1605c81"
+    },
+    "protocol.json": {
+      "bytes": 3213,
+      "sha256": "4c6ca2136be53d883300450d6cf6349cb2ed7e6d29a0fe48ec016bcfc9b31675"
+    },
+    "report.md": {
+      "bytes": 1895,
+      "sha256": "e1aa7903c0314e982ea797eb5cc9165c55fed296c8474b537438335205de18d5"
+    },
+    "survey-results.json": {
+      "bytes": 10286,
+      "sha256": "a410a10d64e83f58736e45ae609e155ec3d34bcfb4cfcf5c01a3349c1caed00c"
+    }
+  },
+  "schema": "migration-manifest/v1"
+}

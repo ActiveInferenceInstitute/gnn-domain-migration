@@ -1,0 +1,693 @@
+{
+  "arrival_days": [
+    5,
+    8,
+    11,
+    13,
+    6,
+    9,
+    12,
+    15
+  ],
+  "checklists": [
+    {
+      "checklist_id": 0,
+      "day": 14,
+      "detected": 1,
+      "effort": 4.0,
+      "region": 0,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 1,
+      "day": 3,
+      "detected": 0,
+      "effort": 2.5,
+      "region": 0,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 2,
+      "day": 5,
+      "detected": 1,
+      "effort": 4.0,
+      "region": 0,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 3,
+      "day": 2,
+      "detected": 0,
+      "effort": 1.0,
+      "region": 0,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 4,
+      "day": 5,
+      "detected": 1,
+      "effort": 3.0,
+      "region": 0,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 5,
+      "day": 5,
+      "detected": 1,
+      "effort": 4.0,
+      "region": 0,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 6,
+      "day": 6,
+      "detected": 0,
+      "effort": 1.5,
+      "region": 0,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 7,
+      "day": 7,
+      "detected": 0,
+      "effort": 1.5,
+      "region": 0,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 8,
+      "day": 9,
+      "detected": 0,
+      "effort": 1.0,
+      "region": 0,
+      "site": 1,
+      "split": "development"
+    },
+    {
+      "checklist_id": 9,
+      "day": 6,
+      "detected": 1,
+      "effort": 3.0,
+      "region": 0,
+      "site": 1,
+      "split": "development"
+    },
+    {
+      "checklist_id": 10,
+      "day": 3,
+      "detected": 0,
+      "effort": 2.0,
+      "region": 0,
+      "site": 1,
+      "split": "development"
+    },
+    {
+      "checklist_id": 11,
+      "day": 19,
+      "detected": 0,
+      "effort": 1.0,
+      "region": 0,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 12,
+      "day": 18,
+      "detected": 1,
+      "effort": 1.0,
+      "region": 0,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 13,
+      "day": 3,
+      "detected": 0,
+      "effort": 1.0,
+      "region": 0,
+      "site": 1,
+      "split": "development"
+    },
+    {
+      "checklist_id": 14,
+      "day": 10,
+      "detected": 1,
+      "effort": 3.0,
+      "region": 0,
+      "site": 1,
+      "split": "development"
+    },
+    {
+      "checklist_id": 15,
+      "day": 8,
+      "detected": 1,
+      "effort": 3.0,
+      "region": 0,
+      "site": 1,
+      "split": "development"
+    },
+    {
+      "checklist_id": 16,
+      "day": 5,
+      "detected": 0,
+      "effort": 3.0,
+      "region": 1,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 17,
+      "day": 15,
+      "detected": 0,
+      "effort": 1.5,
+      "region": 1,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 18,
+      "day": 18,
+      "detected": 0,
+      "effort": 1.0,
+      "region": 1,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 19,
+      "day": 6,
+      "detected": 0,
+      "effort": 2.0,
+      "region": 1,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 20,
+      "day": 11,
+      "detected": 1,
+      "effort": 4.0,
+      "region": 1,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 21,
+      "day": 16,
+      "detected": 1,
+      "effort": 2.0,
+      "region": 1,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 22,
+      "day": 17,
+      "detected": 1,
+      "effort": 1.0,
+      "region": 1,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 23,
+      "day": 3,
+      "detected": 0,
+      "effort": 3.0,
+      "region": 1,
+      "site": 1,
+      "split": "development"
+    },
+    {
+      "checklist_id": 24,
+      "day": 5,
+      "detected": 0,
+      "effort": 3.0,
+      "region": 1,
+      "site": 1,
+      "split": "development"
+    },
+    {
+      "checklist_id": 25,
+      "day": 6,
+      "detected": 0,
+      "effort": 4.0,
+      "region": 1,
+      "site": 1,
+      "split": "development"
+    },
+    {
+      "checklist_id": 26,
+      "day": 14,
+      "detected": 0,
+      "effort": 1.5,
+      "region": 1,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 27,
+      "day": 20,
+      "detected": 0,
+      "effort": 1.0,
+      "region": 1,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 28,
+      "day": 13,
+      "detected": 1,
+      "effort": 3.0,
+      "region": 1,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 29,
+      "day": 1,
+      "detected": 0,
+      "effort": 3.0,
+      "region": 1,
+      "site": 1,
+      "split": "development"
+    },
+    {
+      "checklist_id": 30,
+      "day": 21,
+      "detected": 1,
+      "effort": 2.0,
+      "region": 2,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 31,
+      "day": 9,
+      "detected": 0,
+      "effort": 3.0,
+      "region": 2,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 32,
+      "day": 11,
+      "detected": 1,
+      "effort": 1.5,
+      "region": 2,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 33,
+      "day": 18,
+      "detected": 0,
+      "effort": 1.5,
+      "region": 2,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 34,
+      "day": 1,
+      "detected": 0,
+      "effort": 4.0,
+      "region": 2,
+      "site": 1,
+      "split": "development"
+    },
+    {
+      "checklist_id": 35,
+      "day": 15,
+      "detected": 0,
+      "effort": 1.0,
+      "region": 2,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 36,
+      "day": 23,
+      "detected": 1,
+      "effort": 4.0,
+      "region": 2,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 37,
+      "day": 12,
+      "detected": 1,
+      "effort": 4.0,
+      "region": 2,
+      "site": 1,
+      "split": "development"
+    },
+    {
+      "checklist_id": 38,
+      "day": 1,
+      "detected": 0,
+      "effort": 1.0,
+      "region": 3,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 39,
+      "day": 8,
+      "detected": 0,
+      "effort": 1.5,
+      "region": 3,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 40,
+      "day": 5,
+      "detected": 0,
+      "effort": 3.0,
+      "region": 3,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 41,
+      "day": 2,
+      "detected": 0,
+      "effort": 2.0,
+      "region": 3,
+      "site": 0,
+      "split": "development"
+    },
+    {
+      "checklist_id": 42,
+      "day": 23,
+      "detected": 0,
+      "effort": 1.0,
+      "region": 3,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 43,
+      "day": 13,
+      "detected": 1,
+      "effort": 4.0,
+      "region": 3,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 44,
+      "day": 21,
+      "detected": 1,
+      "effort": 4.0,
+      "region": 3,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 45,
+      "day": 9,
+      "detected": 0,
+      "effort": 2.5,
+      "region": 3,
+      "site": 1,
+      "split": "development"
+    },
+    {
+      "checklist_id": 46,
+      "day": 1,
+      "detected": 0,
+      "effort": 4.0,
+      "region": 4,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 47,
+      "day": 23,
+      "detected": 1,
+      "effort": 2.5,
+      "region": 4,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 48,
+      "day": 9,
+      "detected": 1,
+      "effort": 4.0,
+      "region": 4,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 49,
+      "day": 6,
+      "detected": 1,
+      "effort": 3.0,
+      "region": 4,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 50,
+      "day": 18,
+      "detected": 1,
+      "effort": 3.0,
+      "region": 4,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 51,
+      "day": 17,
+      "detected": 0,
+      "effort": 1.0,
+      "region": 4,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 52,
+      "day": 1,
+      "detected": 0,
+      "effort": 1.5,
+      "region": 4,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 53,
+      "day": 4,
+      "detected": 0,
+      "effort": 1.5,
+      "region": 4,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 54,
+      "day": 1,
+      "detected": 0,
+      "effort": 1.0,
+      "region": 4,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 55,
+      "day": 14,
+      "detected": 0,
+      "effort": 1.0,
+      "region": 4,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 56,
+      "day": 6,
+      "detected": 1,
+      "effort": 2.0,
+      "region": 4,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 57,
+      "day": 15,
+      "detected": 0,
+      "effort": 1.5,
+      "region": 4,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 58,
+      "day": 20,
+      "detected": 0,
+      "effort": 3.0,
+      "region": 4,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 59,
+      "day": 14,
+      "detected": 0,
+      "effort": 1.0,
+      "region": 4,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 60,
+      "day": 14,
+      "detected": 1,
+      "effort": 2.0,
+      "region": 5,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 61,
+      "day": 18,
+      "detected": 1,
+      "effort": 4.0,
+      "region": 5,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 62,
+      "day": 16,
+      "detected": 1,
+      "effort": 4.0,
+      "region": 5,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 63,
+      "day": 8,
+      "detected": 0,
+      "effort": 3.0,
+      "region": 5,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 64,
+      "day": 3,
+      "detected": 0,
+      "effort": 3.0,
+      "region": 5,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 65,
+      "day": 6,
+      "detected": 0,
+      "effort": 2.5,
+      "region": 5,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 66,
+      "day": 17,
+      "detected": 1,
+      "effort": 2.5,
+      "region": 6,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 67,
+      "day": 7,
+      "detected": 0,
+      "effort": 1.5,
+      "region": 6,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 68,
+      "day": 16,
+      "detected": 0,
+      "effort": 2.5,
+      "region": 6,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 69,
+      "day": 7,
+      "detected": 0,
+      "effort": 2.0,
+      "region": 6,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 70,
+      "day": 14,
+      "detected": 0,
+      "effort": 1.0,
+      "region": 7,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 71,
+      "day": 11,
+      "detected": 0,
+      "effort": 2.5,
+      "region": 7,
+      "site": 0,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 72,
+      "day": 16,
+      "detected": 1,
+      "effort": 3.0,
+      "region": 7,
+      "site": 1,
+      "split": "held_out"
+    },
+    {
+      "checklist_id": 73,
+      "day": 6,
+      "detected": 0,
+      "effort": 2.0,
+      "region": 7,
+      "site": 1,
+      "split": "held_out"
+    }
+  ],
+  "days": 24,
+  "development_days": 12,
+  "development_regions": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "note": "synthetic complete checklists with effort and presence/detection draws; arrival days are a sealed simulated migration benchmark",
+  "regions": 8,
+  "schema": "migration-pilot-checklists/v1",
+  "sites_per_region": 2,
+  "true_beta": 0.45
+}
