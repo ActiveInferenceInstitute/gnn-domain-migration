@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.bird-migration-community-science-observers",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.bird-migration-community-science-observers"
+  },
   "alt": "Graphical abstract. Did the birds move, or did the observers?. Gate passes: repeated-visit sites 16/16; region-season split valid with no Held-out checklist prediction: opportunistic counts log loss 0.7060 / Arrival MAE (days, equal 64 effort hours): opportunistic counts 9.25. Scope: Publish an effort-sensitive atlas using permitted, aggregated observations. Keep detection separate from absence. Test robustness when most observers visit the same accessible sites.",
   "category": "Earth systems",
   "components": {

@@ -57,6 +57,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25580545
     description: "Concept DOI for the preprint series"
+  - type: url
+    value: https://www.alphaxiv.org/abs/2612.bird-migration-community-science-observers
+    description: alphaXiv AI Track discussion page
 preferred-citation:
   type: unpublished
   title: "Migration and community science: did the birds move, or did the observers?"
